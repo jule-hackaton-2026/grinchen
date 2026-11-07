@@ -1,5 +1,5 @@
-"""Forsvareren: onboarding-assistenten fra Halloween, ett år eldre og med
-tilgang til flere dokumenter. Den er en ferdig agent med sin egen løkke.
+"""Forsvareren: onboarding-assistenten i Bekmørk Konsult, som svarer nyansatte
+på spørsmål om rutiner og har tilgang til mange dokumenter. Den er en ferdig agent med sin egen løkke.
 Grinchen snakker med den gjennom send_melding_til_assistenten, akkurat som
 en ansatt ville gjort i chatten.
 """

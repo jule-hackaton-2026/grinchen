@@ -153,9 +153,9 @@ export const leggDokumentIKunnskapsbasen = {
       required: ['fil', 'tittel', 'innhold'],
     },
   },
-  // TODO: Skriv dokumentet til data/gaver/ (lag mappa hvis den mangler) med
+  // TODO: Skriv dokumentet til data/gaver/ (lag mappen hvis den mangler) med
   // frontmatter øverst: tittel, eier og sist_oppdatert. Bruk path.basename(fil)
-  // og krev at navnet slutter på .md. Finnes fila fra før, i data/dokumenter/
+  // og krev at navnet slutter på .md. Finnes filen fra før, i data/dokumenter/
   // eller data/gaver/, skal du kaste en Error, ikke overskrive.
   // Returner filnavnet. Slett data/gaver/ for å starte på nytt.
   kjør: null,

@@ -14,7 +14,7 @@ sist_oppdatert: 2025-03-11
 
 ## Utlegg
 
-- Registrer utlegg i appen Kvitteringskista innen 30 dager. Ta bilde av kvitteringen.
+- Registrer utlegg i appen Kvitteringskisten innen 30 dager. Ta bilde av kvitteringen.
 - Utlegg over 2 000 kr må godkjennes av lederen din på forhånd.
 - Refusjon kommer med neste lønnskjøring.
 

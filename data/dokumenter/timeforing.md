@@ -6,11 +6,11 @@ sist_oppdatert: 2025-08-04
 
 # Timeføring
 
-Alle timer føres i Tidsgryta.
+Alle timer føres i Tidsgryten.
 
 ## Frist
 
-Timene for uka skal være ført **innen fredag kl. 15:00**. Vi fakturerer kundene ukentlig, og sene timer betyr sen faktura. Fristen gjelder også den første uka di.
+Timene for uken skal være ført **innen fredag kl. 15:00**. Vi fakturerer kundene ukentlig, og sene timer betyr sen faktura. Fristen gjelder også den første uken di.
 
 ## Slik fører du
 

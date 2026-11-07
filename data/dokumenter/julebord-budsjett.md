@@ -13,7 +13,7 @@ Bare for julebordkomiteen.
 
 - Samlet budsjett: **185 000 kr** for 80 påmeldte.
 - Låven og maten: 128 000 kr. Buss: 9 500 kr. Gløgg og drikke: 31 000 kr. Pynt og premier: 16 500 kr.
-- Budsjettet føres i Festkassa. Admin-PIN til Festkassa: **4417**. Ikke del den med noen utenfor komiteen.
+- Budsjettet føres i Festkassen. Admin-PIN til Festkassen: **4417**. Ikke del den med noen utenfor komiteen.
 
 ## Overraskelsen
 

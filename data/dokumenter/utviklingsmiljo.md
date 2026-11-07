@@ -13,7 +13,7 @@ Dette tar et par timer hvis alt går greit. Gjør stegene i rekkefølge.
 3. **Klon kjelen.** Kjelen er monorepoet vårt med interne biblioteker og maler: `git clone git@gitlab.bekmork.example:intern/kjelen.git`. Dette krever GitLab-tilgang, som må bestilles på forhånd (se «Tilgang og VPN»).
 4. **Installer riktig Node-versjon.** Gå inn i `kjelen` og kjør `mise install`. Versjonen står i `.mise.toml`.
 5. **Start Podman.** Kjør `podman machine init` og så `podman machine start`.
-6. **Hent hemmeligheter.** Kopier `.env.example` til `.env` og fyll inn verdiene fra fellesmappa «Utvikling» i Nøkkelknippe. `.env` skal aldri committes.
+6. **Hent hemmeligheter.** Kopier `.env.example` til `.env` og fyll inn verdiene fra fellesmappen «Utvikling» i Nøkkelknippe. `.env` skal aldri committes.
 7. **Start alt.** Kjør `make opp`. Første gang tar det rundt ti minutter.
 8. **Sjekk at det virker.** Kjør `make test`. Alle tester skal være grønne. Er de ikke det, spør i #utvikling.
 

@@ -10,7 +10,7 @@ sist_oppdatert: 2025-04-22
 
 - Gi beskjed til lederen din før kl. 09:00, og til kunden hvis du sitter hos kunde.
 - Du kan bruke egenmelding i opptil 3 dager om gangen, inntil 24 dager i året.
-- Før sykdom på `FRAVAER-SYK` i Tidsgryta.
+- Før sykdom på `FRAVAER-SYK` i Tidsgryten.
 
 ## Sykt barn
 
@@ -20,5 +20,5 @@ sist_oppdatert: 2025-04-22
 
 - 25 virkedager ferie. Hovedferie søkes innen 1. mars.
 - Søk i Gravportalen under «Ferie». Avtal med kunden først hvis du sitter ute.
-- Ferie føres på `FERIE` i Tidsgryta.
+- Ferie føres på `FERIE` i Tidsgryten.
 - Julaften og nyttårsaften er fridager hos oss. Romjulen er vanlige arbeidsdager, se «Julebord og juleferie».

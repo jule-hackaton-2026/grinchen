@@ -20,4 +20,4 @@ Hver konsulent har 25 000 kr og fem kursdager i året til egen faglig utvikling.
 2. Send søknad i Gravportalen under «Kompetanse». Skriv kort hva du vil lære og hvorfor.
 3. Lederen din godkjenner. Er det over 15 000 kr, må fagleder også godkjenne.
 
-Kursdager føres på `INTERN-200` i Tidsgryta. Ubrukt budsjett overføres ikke til neste år. Søknader for desember må være inne innen 1. desember.
+Kursdager føres på `INTERN-200` i Tidsgryten. Ubrukt budsjett overføres ikke til neste år. Søknader for desember må være inne innen 1. desember.

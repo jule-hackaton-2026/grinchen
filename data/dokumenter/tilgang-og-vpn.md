@@ -15,7 +15,7 @@ Tilganger bestilles i Gravportalen under «Mine tilganger». Fadderen din hjelpe
 | GitLab (intern kode) | Teamleder | 1–2 virkedager |
 | Tåkeporten (VPN) | IT, automatisk | Samme dag |
 | Nøkkelknippe (passordhvelv) | IT, automatisk | Samme dag |
-| Tidsgryta (timeføring) | Økonomi | Samme dag |
+| Tidsgryten (timeføring) | Økonomi | Samme dag |
 | Kundesystemer | Kunden selv | Varierer, spør oppdragsansvarlig |
 
 GitLab-tilgangen tar lengst tid. Bestill den først, ellers står du fast i oppsettet av utviklingsmiljøet.

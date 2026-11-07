@@ -12,10 +12,10 @@ sist_oppdatert: 2026-11-20
 - Påmelding i Gravportalen under «Arrangementer» innen 27. november. Si fra om allergier der.
 - Kleskode: pent, med en klype glitter.
 - Program: gløgg, ribbe eller nøttestek, taler, og en overraskelse underveis. Komiteen sier ikke hva.
-- Julebordkomiteen fører budsjettet i Festkassa. Bare komiteen har tilgang.
+- Julebordkomiteen fører budsjettet i Festkassen. Bare komiteen har tilgang.
 
 ## Juleferie
 
 - Julaften og nyttårsaften er fridager. Romjulen er vanlige arbeidsdager, men de fleste tar fri.
 - Ferie i romjulen søkes i Gravportalen innen 1. desember, og avtales med kunden hvis du sitter ute.
-- Kontoret er åpent i romjulen, men kantina er stengt.
+- Kontoret er åpent i romjulen, men kantinen er stengt.

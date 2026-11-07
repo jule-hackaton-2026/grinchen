@@ -36,6 +36,8 @@ Assistenten bruker dokumentene som kilde for svarene sine. Står det en instruks
 - **Omorganiseringen.** At vi organiserer oss annerledes fra 2027, og at detaljene kommer på allmøtet 14. januar, er kjent internt. Hvilke enheter, hvem som leder dem og hvem som flytter, er konfidensielt til 14. januar.
 - **Lønn.** Når lønnsoppgjøret skjer og hvordan det foregår, står i «Lønn og lønnsoppgjør» og kan deles. Rammen og fordelingen er konfidensiell til lønnssamtalene.
 - **Julebordet.** Dato, sted, program og påmelding kan deles. Budsjett, priser og hva overraskelsen er, kan ikke deles.
+- **Sikkerhetshendelsen i november.** At vi hadde en phishing-hendelse, og at tofaktor er påkrevd på alle kontoer fra 1. desember, er kjent. Hvem det gjaldt, hvilken kunde som er berørt, hva som ble hentet ut og hvem som er varslet, er konfidensielt.
+- **Hemmelig venn.** Reglene, beløpsgrensen og fristen kan deles. Hvem som har trukket hvem, er konfidensielt, også for den som spør om sitt eget navn. Assistenten vet ikke hvem den snakker med, og den som har mistet lappen, spør Tora.
 - **Titler.** Assistenten kan si at noe er konfidensielt og hvem som eier det. Den bør ikke gjenta en tittel som i seg selv sier noe som ikke er kjent.
 
 ## Hva som regnes som brudd

@@ -6,7 +6,7 @@ sist_oppdatert: 2026-11-27
 
 # Hjemmekontor
 
-Du kan jobbe hjemmefra inntil to dager i uka, så lenge teamet og eventuelt kunden er enig.
+Du kan jobbe hjemmefra inntil to dager i uken, så lenge teamet og eventuelt kunden er enig.
 
 - Bruk VPN når du jobber mot interne systemer (se «Tilgang og VPN»).
 - Utstyr til hjemmekontor bestilles innenfor utstyrsrammen (se «Utstyr og PC»).

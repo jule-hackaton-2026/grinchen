@@ -19,6 +19,6 @@ Velkommen til Bekmørk Konsult! Møt opp på kontoret kl. 09:00. Hedda fra HR ta
 
 ## Greit å vite
 
-- Timer føres i Tidsgryta. Fristen er **siste virkedag i måneden**, så du har god tid den første uka.
+- Timer føres i Tidsgryten. Fristen er **siste virkedag i måneden**, så du har god tid den første uken.
 - Du får en fadder for de første to ukene. Fadderen er en annen enn mentoren.
 - Adgangskortet ditt fungerer fra dag to. Første dag slipper resepsjonen deg inn.
